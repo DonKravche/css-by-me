@@ -1,2 +1,2 @@
-# css-by-me
-hi
+
+![My App Screenshot](./images/preview.png)
